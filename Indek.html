@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balina Spaku | Luxury Home Service Bali</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark-brown: #3C2A21;
+            --light-brown: #895235;
+            --white: #FFFFFF;
+            --off-white: #F9F5F2;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--off-white);
+            color: var(--dark-brown);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* --- Profile Header --- */
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(to bottom, #ede0d4, var(--off-white));
+        }
+
+        .profile-frame {
+            width: 180px;
+            height: 180px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            border: 8px solid var(--gold);
+            padding: 5px;
+            background: var(--white);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            position: relative;
+            /* Simulasi Ukiran Bali dengan Border Image atau Shadow */
+            outline: 3px double var(--light-brown);
+            outline-offset: 5px;
+        }
+
+        .profile-frame img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .brand-name {
+            font-size: 2.5rem;
+            color: var(--dark-brown);
+            letter-spacing: 2px;
+            margin-top: 20px;
+        }
+
+        /* --- Full Video Section --- */
+        .video-container {
+            width: 100%;
+            height: 80vh;
+            background: #000;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- Content Sections --- */
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .package-card {
+            background: var(--white);
+            border: 1px solid var(--gold);
+            padding: 30px;
+            margin: 20px auto;
+            display: inline-block;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .price {
+            font-size: 2rem;
+            color: var(--light-brown);
+            font-weight: bold;
+        }
+
+        .feature-text {
+            font-size: 1.2rem;
+            margin: 15px 0;
+            line-height: 1.8;
+            color: var(--dark-brown);
+        }
+
+        .gold-divider {
+            width: 80px;
+            height: 3px;
+            background-color: var(--gold);
+            margin: 20px auto;
+        }
+
+        /* --- Slideshow Styling --- */
+        .slider-box {
+            width: 80%;
+            max-width: 600px;
+            margin: 40px auto;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .slides {
+            display: flex;
+            width: 400%; /* 4 foto */
+            animation: slide 12s infinite ease-in-out;
+        }
+
+        .slides img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        @keyframes slide {
+            0% { margin-left: 0%; }
+            20% { margin-left: 0%; }
+            25% { margin-left: -100%; }
+            45% { margin-left: -100%; }
+            50% { margin-left: -200%; }
+            70% { margin-left: -200%; }
+            75% { margin-left: -300%; }
+            95% { margin-left: -300%; }
+            100% { margin-left: 0%; }
+        }
+
+        /* --- Footer & Social --- */
+        footer {
+            background-color: var(--dark-brown);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .social-icons {
+            margin: 20px 0;
+        }
+
+        .social-icons a {
+            color: var(--gold);
+            font-size: 24px;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: var(--white);
+        }
+
+        /* --- Floating WA Button --- */
+        .btn-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 35px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="profile-frame">
+            <img src="https://via.placeholder.com/200x200?text=Balina+Spaku" alt="Balina Spaku Profile">
+        </div>
+        <h1 class="brand-name">BALINA SPAKU</h1>
+        <p style="letter-spacing: 5px; color: var(--light-brown);">LUXURY HOME SERVICE</p>
+    </header>
+
+    <section class="video-container">
+        <video autoplay muted loop playsinline>
+            <source src="Balina.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section class="section">
+        <div class="package-card">
+            <h3>PREMIUM PACKAGE</h3>
+            <div class="price">IDR 200.000 / Jam</div>
+        </div>
+
+        <div class="feature-text">
+            <div class="gold-divider"></div>
+            <p>Pijat Refleksi & Aroma Terapi</p>
+            <div class="gold-divider"></div>
+            <p>Melayani Panggilan ke Rumah, Hotel, dan Villa</p>
+            <div class="gold-divider"></div>
+            <p>Pelayanan Tepat Waktu & Terpercaya</p>
+            <div class="gold-divider"></div>
+            <p>Memiliki <strong>300+ Terapis Profesional</strong> Tersebar di Seluruh Bali</p>
+        </div>
+    </section>
+
+    <h2 style="text-align: center;">Our Professional Therapists</h2>
+    <div class="slider-box">
+        <div class="slides">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600" alt="Therapist 1">
+            <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=600" alt="Therapist 2">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600" alt="Therapist 3">
+            <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=600" alt="Therapist 4">
+        </div>
+    </div>
+
+    <h2 style="text-align: center;">Experience Luxury</h2>
+    <div class="slider-box">
+        <div class="slides">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600" alt="Room 1">
+            <img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?w=600" alt="Room 2">
+            <img src="https://images.unsplash.com/photo-1630138255286-904037597143?w=600" alt="Room 3">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600" alt="Room 4">
+        </div>
+    </div>
+
+    <footer>
+        <h3>Contact Us</h3>
+        <p>Email: info@balinaspaku.com</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="mailto:info@balinaspaku.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2024 Balina Spaku Bali. All Rights Reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/6281234567890" class="btn-wa" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
